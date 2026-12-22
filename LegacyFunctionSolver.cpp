@@ -145,7 +145,7 @@ int main() {
     double a = 0.0, b = 0.0, h = 0.0;
 
     try {
-        cout << "=== Lab 4: Legacy Function Solver (Variant 13) ===" << endl;
+        cout << "=== Lab 5 (v2.0): Legacy Function Solver (Variant 13) ===" << endl;
         cout << "Select input source (1 - keyboard, 2 - file): ";
         int mode = 0;
         cin >> mode;
